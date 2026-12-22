@@ -91,15 +91,6 @@ A player should play. TVOD was created to keep that experience simple:
 | **RSS feed** | **Settings** |
 | ![RSS feed results listing Blender open movie torrents](docs/images/rss.png) | ![Settings page with download location, upload limit and cache size](docs/images/settings.png) |
 
-## System requirements
-
-| Item | Requirement |
-|---|---|
-| Operating system | Windows 11 x64 |
-| Graphics driver | GPU driver with Vulkan support |
-| Disk space | About 108 MB for the program, plus the BitTorrent cache (20 GB limit by default) |
-| Interface language | Simplified Chinese |
-
 ## Quick start
 
 | Task | Action |
