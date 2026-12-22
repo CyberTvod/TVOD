@@ -22,8 +22,6 @@
 
 TVOD 是一款面向 Windows 的**轻量视频播放器**。主程序采用 C 语言与原生 Win32 开发，界面完全自绘，播放内核为 [mpv](https://mpv.io/)（libmpv），BT 引擎为 [libtorrent](https://www.libtorrent.org/)。它既是**本地视频播放器**，也是支持边下边播的**磁力播放器**，并内置 RSS 订阅与 Internet Archive（互联网档案馆）检索。
 
-**[下载 TVOD v0.1.1（Windows x64，约 44 MB）](https://github.com/CyberTvod/TVOD/releases/tag/v0.1.1)**
-
 ## 插件与开放 API
 
 TVOD 通过来源插件扩展内容来源，每个来源对应 `plugins` 目录中的一个独立 DLL。插件负责链接识别、搜索与解析，界面、播放、下载管理与播放记录由主程序统一提供。
