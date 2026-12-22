@@ -7,7 +7,7 @@
 <p align="center"><a href="README.md">简体中文</a> · <b>English</b></p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/release-v0.1.0-3F7FF5" alt="Release v0.1.0"></a>
+  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/release-v0.1.1-3F7FF5" alt="Release v0.1.1"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20x64-3F7FF5" alt="Platform: Windows x64">
 </p>
 
@@ -15,7 +15,7 @@
 
 TVOD is a **lightweight video player for Windows**, written in C on native Win32 with a fully custom-drawn interface. Playback is powered by [mpv](https://mpv.io/) (libmpv) and BitTorrent by [libtorrent](https://www.libtorrent.org/). It plays local video files, **streams torrents and magnet links while they download**, and includes RSS feeds and Internet Archive search.
 
-**[Download TVOD v0.1.0 (Windows x64, about 44 MB)](https://github.com/CyberTvod/TVOD/releases/tag/v0.1.0)**
+**[Download TVOD v0.1.1 (Windows x64, about 44 MB)](https://github.com/CyberTvod/TVOD/releases/tag/v0.1.1)**
 
 ## Why TVOD
 
@@ -82,14 +82,14 @@ A player should play. TVOD was created to keep that experience simple:
 
 ## Download and installation
 
-1. Open the [Releases](https://github.com/CyberTvod/TVOD/releases) page and download `TVOD-v0.1.0-win-x64.zip`.
+1. Open the [Releases](https://github.com/CyberTvod/TVOD/releases) page and download `TVOD-v0.1.1-win-x64.zip`.
 2. Extract the entire archive to a writable folder, for example `D:\TVOD`.
 3. Run `TVOD.exe`.
 
 To verify the download in PowerShell:
 
 ```powershell
-Get-FileHash .\TVOD-v0.1.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\TVOD-v0.1.1-win-x64.zip -Algorithm SHA256
 ```
 
 Compare the result with the SHA-256 value in the release notes. To remove TVOD, delete its folder. If it was set as the default player, choose another default app in Windows Settings first.
@@ -130,7 +130,8 @@ Compare the result with the SHA-256 value in the release notes. To remove TVOD, 
 Content sources are added through plugins. Each source is a separate DLL in the `plugins` folder that handles link recognition, search and parsing, while TVOD provides the interface, playback, download management and history.
 
 - Copy the plugin DLL to the `plugins` folder and restart TVOD
-- The interface is a standard C ABI and is backward compatible from interface version 15
+- Plugins can provide link recognition, search, downloads, live streams and on-screen comments (danmaku); the display area, font size and opacity of comments are adjustable during playback
+- The interface is a standard C ABI, currently at version 16 and backward compatible from version 15
 - The download includes two built-in sources: Internet Archive and Feeds
 
 | Related repository | Purpose |
@@ -155,6 +156,8 @@ Make sure the archive was fully extracted and that `libmpv-2.dll` is in the same
 ## Feedback
 
 Bug reports, feature requests and general feedback are welcome in [Issues](https://github.com/CyberTvod/TVOD/issues). Including your Windows version, GPU model and steps to reproduce helps us resolve problems faster.
+
+Community: [Telegram group](https://t.me/cybertvod)
 
 ## Third-party components and licenses
 

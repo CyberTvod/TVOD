@@ -7,7 +7,7 @@
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.1.0-3F7FF5" alt="版本 v0.1.0"></a>
+  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.1.1-3F7FF5" alt="版本 v0.1.1"></a>
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-3F7FF5" alt="平台：Windows x64">
 </p>
 
@@ -15,7 +15,7 @@
 
 TVOD 是一款面向 Windows 的**轻量视频播放器**。主程序采用 C 语言与原生 Win32 开发，界面完全自绘，播放内核为 [mpv](https://mpv.io/)（libmpv），BT 引擎为 [libtorrent](https://www.libtorrent.org/)。它既是**本地视频播放器**，也是支持边下边播的**磁力播放器**，并内置 RSS 订阅与 Internet Archive（互联网档案馆）检索。
 
-**[下载 TVOD v0.1.0（Windows x64，约 44 MB）](https://github.com/CyberTvod/TVOD/releases/tag/v0.1.0)**
+**[下载 TVOD v0.1.1（Windows x64，约 44 MB）](https://github.com/CyberTvod/TVOD/releases/tag/v0.1.1)**
 
 ## 开发初衷
 
@@ -82,14 +82,14 @@ TVOD 是一款面向 Windows 的**轻量视频播放器**。主程序采用 C �
 
 ## 下载与安装
 
-1. 前往 [Releases](https://github.com/CyberTvod/TVOD/releases) 页面，下载 `TVOD-v0.1.0-win-x64.zip`。
+1. 前往 [Releases](https://github.com/CyberTvod/TVOD/releases) 页面，下载 `TVOD-v0.1.1-win-x64.zip`。
 2. 将压缩包完整解压至具有写入权限的文件夹，例如 `D:\TVOD`。
 3. 运行 `TVOD.exe`。
 
 校验下载文件（PowerShell）：
 
 ```powershell
-Get-FileHash .\TVOD-v0.1.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\TVOD-v0.1.1-win-x64.zip -Algorithm SHA256
 ```
 
 将结果与 Release 说明中的 SHA-256 比对。如需移除 TVOD，删除程序文件夹即可；若曾将其设为默认播放器，请先在 Windows 设置中更换默认应用。
@@ -130,7 +130,8 @@ Get-FileHash .\TVOD-v0.1.0-win-x64.zip -Algorithm SHA256
 TVOD 通过来源插件扩展内容来源，每个来源对应 `plugins` 目录中的一个独立 DLL。插件负责链接识别、搜索与解析，界面、播放、下载管理与播放记录由主程序统一提供。
 
 - 将插件 DLL 放入 `plugins` 文件夹，重新启动 TVOD 后生效
-- 插件接口为标准 C ABI，自接口版本 15 起保持向后兼容
+- 插件可提供链接识别、搜索、下载、直播与弹幕，弹幕的显示区域、字号与不透明度可在播放时调整
+- 插件接口为标准 C ABI，当前接口版本为 16，自版本 15 起保持向后兼容
 - 下载包内置「档案馆」与「订阅」两个来源
 
 | 相关仓库 | 用途 |
@@ -155,6 +156,8 @@ TVOD 无需注册账号，最近播放仅保存在本机，用于续播，可逐
 ## 反馈与建议
 
 欢迎通过 [Issues](https://github.com/CyberTvod/TVOD/issues) 提交问题报告、功能建议与使用反馈。附上系统版本、显卡型号与复现步骤，有助于更快定位问题。
+
+使用交流：[Telegram 交流群](https://t.me/cybertvod)
 
 ## 第三方组件与许可证
 
