@@ -7,8 +7,7 @@
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/github/v/release/CyberTvod/TVOD?include_prereleases&label=%E7%89%88%E6%9C%AC" alt="最新版本"></a>
-  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/github/downloads/CyberTvod/TVOD/total?label=%E4%B8%8B%E8%BD%BD" alt="下载次数"></a>
+  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.1.0-3F7FF5" alt="版本 v0.1.0"></a>
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-3F7FF5" alt="平台：Windows x64">
 </p>
 
@@ -76,8 +75,8 @@ TVOD 是一款面向 Windows 的**轻量视频播放器**。主程序采用 C �
 
 | 项目 | 要求 |
 |---|---|
-| 操作系统 | Windows 11 x64（开发与测试环境）；其他版本尚未验证 |
-| 显卡驱动 | 需提供 Vulkan 运行库（`vulkan-1.dll`），通常随显卡驱动安装 |
+| 操作系统 | Windows 11 x64 |
+| 显卡驱动 | 支持 Vulkan 的显卡驱动 |
 | 磁盘空间 | 程序约 108 MB；BT 缓存另计，默认上限为 20 GB |
 | 界面语言 | 简体中文 |
 
@@ -126,8 +125,6 @@ Get-FileHash .\TVOD-v0.1.0-win-x64.zip -Algorithm SHA256
 | 链接 | HTTP / HTTPS 媒体地址、磁力链接、`.torrent` 种子文件 |
 | 订阅 | RSS、Atom、Torznab |
 
-具体编码格式的支持情况取决于随附的 libmpv 与 FFmpeg。
-
 ## 插件说明
 
 TVOD 通过来源插件扩展内容来源，每个来源对应 `plugins` 目录中的一个独立 DLL。插件负责链接识别、搜索与解析，界面、播放、下载管理与播放记录由主程序统一提供。
@@ -141,15 +138,13 @@ TVOD 通过来源插件扩展内容来源，每个来源对应 `plugins` 目录�
 | [TVOD_Plugins](https://github.com/CyberTvod/TVOD_Plugins) | TVOD 插件的发布仓库 |
 | [TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI) | 插件接口定义与开发文档的发布仓库 |
 
-插件在主程序进程内运行，请仅使用来源可信的插件。
-
 ## 常见问题
 
-**TVOD 是无痕播放器吗？**
-TVOD 会在本机保存最近播放，用于续播，因此并非完全不留记录的无痕播放器。记录仅保存在本机，无需注册账号，可逐条删除或一键清理。清理播放记录不会删除已下载的视频、BT 缓存和种子文件：BT 缓存可在设置中单独清空；如需清除全部本机数据，请退出程序后删除 `data` 与 `cache` 文件夹。
+**无痕播放器：如何管理和清除播放记录？**
+TVOD 无需注册账号，最近播放仅保存在本机，用于续播，可逐条删除或一键清理，封面与播放进度同时删除。BT 缓存可在设置中单独清空。退出程序后删除 `data` 与 `cache` 文件夹，即可清除其余本机数据；已下载的视频保留在下载位置。
 
-**播放 BT 内容时是否会上传数据？**
-会。「边看边分享」默认开启，上传限速为 500 KB/s，可在设置中调整或关闭；关闭后上传速度限制为 1 KB/s。关闭视频后，做种随即停止。
+**如何设置 BT 上传？**
+在「设置」→「分享与缓存」中调整。「边看边分享」默认开启，上传限速为 500 KB/s，可选择其他限速或关闭；关闭后上传限制为 1 KB/s。关闭视频后，做种随即停止。
 
 **能否将 TVOD 设为 Windows 默认播放器？**
 可以。在「设置」→「默认播放器」中登记支持的格式，然后在 Windows 默认应用设置中确认。
@@ -157,12 +152,9 @@ TVOD 会在本机保存最近播放，用于续播，因此并非完全不留记
 **提示无法播放或缺少组件时如何处理？**
 请确认压缩包已完整解压，`libmpv-2.dll` 与 `TVOD.exe` 位于同一文件夹，并安装显卡厂商提供的最新驱动。
 
-**是否支持 macOS、Linux 或 Android？**
-目前仅提供 Windows x64 版本。
+## 反馈与建议
 
-## 版本状态
-
-当前版本 0.1.0 为预发布版本，部分功能仍在完善。问题与建议请提交至 [Issues](https://github.com/CyberTvod/TVOD/issues)，并附上操作系统版本、显卡型号与复现步骤。
+欢迎通过 [Issues](https://github.com/CyberTvod/TVOD/issues) 提交问题报告、功能建议与使用反馈。附上系统版本、显卡型号与复现步骤，有助于更快定位问题。
 
 ## 第三方组件与许可证
 
