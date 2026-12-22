@@ -22,8 +22,6 @@
 
 TVOD is a **lightweight video player for Windows**, written in C on native Win32 with a fully custom-drawn interface. Playback is powered by [mpv](https://mpv.io/) (libmpv) and BitTorrent by [libtorrent](https://www.libtorrent.org/). It plays local video files, **streams torrents and magnet links while they download**, and includes RSS feeds and Internet Archive search.
 
-**[Download TVOD v0.1.1 (Windows x64, about 44 MB)](https://github.com/CyberTvod/TVOD/releases/tag/v0.1.1)**
-
 ## Plugins and open API
 
 Content sources are added through plugins. Each source is a separate DLL in the `plugins` folder that handles link recognition, search and parsing, while TVOD provides the interface, playback, download management and history.
