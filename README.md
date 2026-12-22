@@ -7,6 +7,13 @@
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
 <p align="center">
+  <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>下载</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD_Plugins/releases"><b>插件</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD_OpenAPI"><b>开放 API</b></a> ·
+  <a href="https://t.me/cybertvod"><b>Telegram 讨论组</b></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.1.1-3F7FF5" alt="版本 v0.1.1"></a>
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-3F7FF5" alt="平台：Windows x64">
 </p>
@@ -16,6 +23,21 @@
 TVOD 是一款面向 Windows 的**轻量视频播放器**。主程序采用 C 语言与原生 Win32 开发，界面完全自绘，播放内核为 [mpv](https://mpv.io/)（libmpv），BT 引擎为 [libtorrent](https://www.libtorrent.org/)。它既是**本地视频播放器**，也是支持边下边播的**磁力播放器**，并内置 RSS 订阅与 Internet Archive（互联网档案馆）检索。
 
 **[下载 TVOD v0.1.1（Windows x64，约 44 MB）](https://github.com/CyberTvod/TVOD/releases/tag/v0.1.1)**
+
+## 插件与开放 API
+
+TVOD 通过来源插件扩展内容来源，每个来源对应 `plugins` 目录中的一个独立 DLL。插件负责链接识别、搜索与解析，界面、播放、下载管理与播放记录由主程序统一提供。
+
+| 入口 | 内容 |
+|---|---|
+| **[插件下载：TVOD_Plugins](https://github.com/CyberTvod/TVOD_Plugins/releases)** | 来源插件的安装包与功能说明 |
+| **[开放 API：TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI)** | 插件接口定义、开发文档与示例工程 |
+| **[Telegram 讨论组](https://t.me/cybertvod)** | 使用交流与插件开发讨论 |
+
+- 将插件 DLL 放入 `plugins` 文件夹，重新启动 TVOD 后生效
+- 插件可提供链接识别、搜索、下载、直播与弹幕，弹幕的显示区域、字号与不透明度可在播放时调整
+- 插件接口为标准 C ABI，当前接口版本为 16，自版本 15 起保持向后兼容
+- 下载包内置「档案馆」与「订阅」两个来源
 
 ## 开发初衷
 
@@ -125,20 +147,6 @@ Get-FileHash .\TVOD-v0.1.1-win-x64.zip -Algorithm SHA256
 | 链接 | HTTP / HTTPS 媒体地址、磁力链接、`.torrent` 种子文件 |
 | 订阅 | RSS、Atom、Torznab |
 
-## 插件说明
-
-TVOD 通过来源插件扩展内容来源，每个来源对应 `plugins` 目录中的一个独立 DLL。插件负责链接识别、搜索与解析，界面、播放、下载管理与播放记录由主程序统一提供。
-
-- 将插件 DLL 放入 `plugins` 文件夹，重新启动 TVOD 后生效
-- 插件可提供链接识别、搜索、下载、直播与弹幕，弹幕的显示区域、字号与不透明度可在播放时调整
-- 插件接口为标准 C ABI，当前接口版本为 16，自版本 15 起保持向后兼容
-- 下载包内置「档案馆」与「订阅」两个来源
-
-| 相关仓库 | 用途 |
-|---|---|
-| [TVOD_Plugins](https://github.com/CyberTvod/TVOD_Plugins) | TVOD 插件的发布仓库 |
-| [TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI) | 插件接口定义与开发文档的发布仓库 |
-
 ## 常见问题
 
 **无痕播放器：如何管理和清除播放记录？**
@@ -157,7 +165,7 @@ TVOD 无需注册账号，最近播放仅保存在本机，用于续播，可逐
 
 欢迎通过 [Issues](https://github.com/CyberTvod/TVOD/issues) 提交问题报告、功能建议与使用反馈。附上系统版本、显卡型号与复现步骤，有助于更快定位问题。
 
-使用交流：[Telegram 交流群](https://t.me/cybertvod)
+使用交流与讨论：[Telegram 讨论组](https://t.me/cybertvod)
 
 ## 第三方组件与许可证
 
