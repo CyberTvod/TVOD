@@ -7,8 +7,7 @@
 <p align="center"><a href="README.md">简体中文</a> · <b>English</b></p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/github/v/release/CyberTvod/TVOD?include_prereleases&label=release" alt="Latest release"></a>
-  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/github/downloads/CyberTvod/TVOD/total?label=downloads" alt="Total downloads"></a>
+  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/release-v0.1.0-3F7FF5" alt="Release v0.1.0"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20x64-3F7FF5" alt="Platform: Windows x64">
 </p>
 
@@ -17,8 +16,6 @@
 TVOD is a **lightweight video player for Windows**, written in C on native Win32 with a fully custom-drawn interface. Playback is powered by [mpv](https://mpv.io/) (libmpv) and BitTorrent by [libtorrent](https://www.libtorrent.org/). It plays local video files, **streams torrents and magnet links while they download**, and includes RSS feeds and Internet Archive search.
 
 **[Download TVOD v0.1.0 (Windows x64, about 44 MB)](https://github.com/CyberTvod/TVOD/releases/tag/v0.1.0)**
-
-> The user interface is currently available in Simplified Chinese only.
 
 ## Why TVOD
 
@@ -78,8 +75,8 @@ A player should play. TVOD was created to keep that experience simple:
 
 | Item | Requirement |
 |---|---|
-| Operating system | Windows 11 x64 (development and test environment); other versions have not been verified |
-| Graphics driver | Must provide the Vulkan runtime (`vulkan-1.dll`), normally installed with the GPU driver |
+| Operating system | Windows 11 x64 |
+| Graphics driver | GPU driver with Vulkan support |
 | Disk space | About 108 MB for the program, plus the BitTorrent cache (20 GB limit by default) |
 | Interface language | Simplified Chinese |
 
@@ -128,8 +125,6 @@ Compare the result with the SHA-256 value in the release notes. To remove TVOD, 
 | Links | HTTP / HTTPS media URLs, magnet links, `.torrent` files |
 | Feeds | RSS, Atom, Torznab |
 
-Codec support depends on the bundled libmpv and FFmpeg.
-
 ## Plugins
 
 Content sources are added through plugins. Each source is a separate DLL in the `plugins` folder that handles link recognition, search and parsing, while TVOD provides the interface, playback, download management and history.
@@ -143,15 +138,13 @@ Content sources are added through plugins. Each source is a separate DLL in the 
 | [TVOD_Plugins](https://github.com/CyberTvod/TVOD_Plugins) | Repository for TVOD plugin releases |
 | [TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI) | Repository for the plugin interface definition and development documentation |
 
-Plugins run inside the TVOD process. Use only plugins you trust.
-
 ## FAQ
 
-**Is TVOD a private or incognito video player?**
-TVOD keeps a local list of recently played items so that playback can be resumed, so it is not a player that leaves no history. The list is stored only on your computer, needs no account, and can be cleared per item or all at once. Clearing it does not remove downloaded videos, the BitTorrent cache or torrent files. The BitTorrent cache can be emptied in Settings; to remove all local data, exit TVOD and delete the `data` and `cache` folders.
+**Private playback: how do I manage and clear my history?**
+No account is required. Recently played items are stored only on your computer so that playback can be resumed, and can be deleted individually or cleared all at once, together with their thumbnails and playback positions. The BitTorrent cache can be emptied in Settings. To clear the remaining local data, exit TVOD and delete the `data` and `cache` folders; downloaded videos stay in the download location.
 
-**Does TVOD upload data when playing torrents?**
-Yes. Sharing while watching is enabled by default with a 500 KB/s upload limit, and can be adjusted or turned off in Settings. When it is off, uploads are limited to 1 KB/s. Seeding stops when the video is closed.
+**How do I configure BitTorrent uploads?**
+Open 设置 (Settings) → 分享与缓存 (Sharing and cache). Sharing while watching is enabled by default with a 500 KB/s limit; choose another limit or turn it off, which limits uploads to 1 KB/s. Seeding stops when the video is closed.
 
 **Can TVOD be the default video player in Windows?**
 Yes. Register the supported formats under 设置 (Settings) → 默认播放器 (Default player), then confirm in the Windows default apps settings.
@@ -159,12 +152,9 @@ Yes. Register the supported formats under 设置 (Settings) → 默认播放器 
 **What should I do if a component is missing or playback fails?**
 Make sure the archive was fully extracted and that `libmpv-2.dll` is in the same folder as `TVOD.exe`, then install the latest driver from your GPU vendor.
 
-**Is there a version for macOS, Linux or Android?**
-Only Windows x64 is available at present.
+## Feedback
 
-## Project status
-
-Version 0.1.0 is a pre-release and some features are still being refined. Please report problems and suggestions in [Issues](https://github.com/CyberTvod/TVOD/issues), including your Windows version, GPU model and steps to reproduce.
+Bug reports, feature requests and general feedback are welcome in [Issues](https://github.com/CyberTvod/TVOD/issues). Including your Windows version, GPU model and steps to reproduce helps us resolve problems faster.
 
 ## Third-party components and licenses
 
