@@ -100,20 +100,6 @@ TVOD 通过来源插件扩展内容来源，每个来源对应 `plugins` 目录�
 | 磁盘空间 | 程序约 108 MB；BT 缓存另计，默认上限为 20 GB |
 | 界面语言 | 简体中文 |
 
-## 下载与安装
-
-1. 前往 [Releases](https://github.com/CyberTvod/TVOD/releases) 页面，下载 `TVOD-v0.1.1-win-x64.zip`。
-2. 将压缩包完整解压至具有写入权限的文件夹，例如 `D:\TVOD`。
-3. 运行 `TVOD.exe`。
-
-校验下载文件（PowerShell）：
-
-```powershell
-Get-FileHash .\TVOD-v0.1.1-win-x64.zip -Algorithm SHA256
-```
-
-将结果与 Release 说明中的 SHA-256 比对。如需移除 TVOD，删除程序文件夹即可；若曾将其设为默认播放器，请先在 Windows 设置中更换默认应用。
-
 ## 快速上手
 
 | 目标 | 操作 |
