@@ -100,20 +100,6 @@ A player should play. TVOD was created to keep that experience simple:
 | Disk space | About 108 MB for the program, plus the BitTorrent cache (20 GB limit by default) |
 | Interface language | Simplified Chinese |
 
-## Download and installation
-
-1. Open the [Releases](https://github.com/CyberTvod/TVOD/releases) page and download `TVOD-v0.1.1-win-x64.zip`.
-2. Extract the entire archive to a writable folder, for example `D:\TVOD`.
-3. Run `TVOD.exe`.
-
-To verify the download in PowerShell:
-
-```powershell
-Get-FileHash .\TVOD-v0.1.1-win-x64.zip -Algorithm SHA256
-```
-
-Compare the result with the SHA-256 value in the release notes. To remove TVOD, delete its folder. If it was set as the default player, choose another default app in Windows Settings first.
-
 ## Quick start
 
 | Task | Action |
