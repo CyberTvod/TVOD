@@ -7,6 +7,13 @@
 <p align="center"><a href="README.md">简体中文</a> · <b>English</b></p>
 
 <p align="center">
+  <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>Download</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD_Plugins/releases"><b>Plugins</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD_OpenAPI"><b>Open API</b></a> ·
+  <a href="https://t.me/cybertvod"><b>Telegram group</b></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/release-v0.1.1-3F7FF5" alt="Release v0.1.1"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20x64-3F7FF5" alt="Platform: Windows x64">
 </p>
@@ -16,6 +23,21 @@
 TVOD is a **lightweight video player for Windows**, written in C on native Win32 with a fully custom-drawn interface. Playback is powered by [mpv](https://mpv.io/) (libmpv) and BitTorrent by [libtorrent](https://www.libtorrent.org/). It plays local video files, **streams torrents and magnet links while they download**, and includes RSS feeds and Internet Archive search.
 
 **[Download TVOD v0.1.1 (Windows x64, about 44 MB)](https://github.com/CyberTvod/TVOD/releases/tag/v0.1.1)**
+
+## Plugins and open API
+
+Content sources are added through plugins. Each source is a separate DLL in the `plugins` folder that handles link recognition, search and parsing, while TVOD provides the interface, playback, download management and history.
+
+| Link | Contents |
+|---|---|
+| **[Plugin downloads: TVOD_Plugins](https://github.com/CyberTvod/TVOD_Plugins/releases)** | Source plugin packages and feature descriptions |
+| **[Open API: TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI)** | Plugin interface definition, development documentation and sample project |
+| **[Telegram group](https://t.me/cybertvod)** | Usage questions and plugin development |
+
+- Copy the plugin DLL to the `plugins` folder and restart TVOD
+- Plugins can provide link recognition, search, downloads, live streams and on-screen comments (danmaku); the display area, font size and opacity of comments are adjustable during playback
+- The interface is a standard C ABI, currently at version 16 and backward compatible from version 15
+- The download includes two built-in sources: Internet Archive and Feeds
 
 ## Why TVOD
 
@@ -125,20 +147,6 @@ Compare the result with the SHA-256 value in the release notes. To remove TVOD, 
 | Links | HTTP / HTTPS media URLs, magnet links, `.torrent` files |
 | Feeds | RSS, Atom, Torznab |
 
-## Plugins
-
-Content sources are added through plugins. Each source is a separate DLL in the `plugins` folder that handles link recognition, search and parsing, while TVOD provides the interface, playback, download management and history.
-
-- Copy the plugin DLL to the `plugins` folder and restart TVOD
-- Plugins can provide link recognition, search, downloads, live streams and on-screen comments (danmaku); the display area, font size and opacity of comments are adjustable during playback
-- The interface is a standard C ABI, currently at version 16 and backward compatible from version 15
-- The download includes two built-in sources: Internet Archive and Feeds
-
-| Related repository | Purpose |
-|---|---|
-| [TVOD_Plugins](https://github.com/CyberTvod/TVOD_Plugins) | Repository for TVOD plugin releases |
-| [TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI) | Repository for the plugin interface definition and development documentation |
-
 ## FAQ
 
 **Private playback: how do I manage and clear my history?**
@@ -157,7 +165,7 @@ Make sure the archive was fully extracted and that `libmpv-2.dll` is in the same
 
 Bug reports, feature requests and general feedback are welcome in [Issues](https://github.com/CyberTvod/TVOD/issues). Including your Windows version, GPU model and steps to reproduce helps us resolve problems faster.
 
-Community: [Telegram group](https://t.me/cybertvod)
+Community and discussion: [Telegram group](https://t.me/cybertvod)
 
 ## Third-party components and licenses
 
