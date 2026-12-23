@@ -14,7 +14,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.2.0-3F7FF5" alt="版本 v0.2.0"></a>
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-3F7FF5" alt="平台：Windows x64">
 </p>
 
@@ -34,7 +33,7 @@ TVOD 通过来源插件扩展内容来源，每个来源对应 `plugins` 目录�
 
 - 在「设置」→「更新与插件」中安装和更新插件，重新启动后生效；也可以手动将插件 DLL 放入 `plugins` 文件夹
 - 插件可提供链接识别、搜索、分类浏览、下载、直播、弹幕与播放栏按钮，弹幕的显示区域、字号与不透明度可在播放时调整
-- 插件接口为标准 C ABI，当前接口版本为 17，自版本 15 起保持向后兼容
+- 插件接口为标准 C ABI，保持向后兼容
 - 下载包内置「档案馆」与「订阅」两个来源
 
 ## 开发初衷
