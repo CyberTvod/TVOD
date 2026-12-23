@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>Download</b></a> ·
-  <a href="https://github.com/CyberTvod/TVOD_Plugins/releases"><b>Plugins</b></a> ·
   <a href="https://github.com/CyberTvod/TVOD_OpenAPI"><b>Open API</b></a> ·
   <a href="https://t.me/cybertvod"><b>Telegram group</b></a>
 </p>
@@ -27,7 +26,6 @@ Content sources are added through plugins. Each source is a separate DLL in the 
 
 | Link | Contents |
 |---|---|
-| **[Plugin downloads: TVOD_Plugins](https://github.com/CyberTvod/TVOD_Plugins/releases)** | Source plugin packages and feature descriptions |
 | **[Open API: TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI)** | Plugin interface definition, development documentation and sample project |
 | **[Telegram group](https://t.me/cybertvod)** | Usage questions and plugin development |
 
