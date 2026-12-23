@@ -14,7 +14,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/release-v0.2.0-3F7FF5" alt="Release v0.2.0"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20x64-3F7FF5" alt="Platform: Windows x64">
 </p>
 
@@ -34,7 +33,7 @@ Content sources are added through plugins. Each source is a separate DLL in the 
 
 - Install and update plugins under 设置 (Settings) → 更新与插件 (Updates and plugins), then restart TVOD; plugin DLLs can also be copied to the `plugins` folder manually
 - Plugins can provide link recognition, search, category browsing, downloads, live streams, on-screen comments (danmaku) and control bar buttons; the display area, font size and opacity of comments are adjustable during playback
-- The interface is a standard C ABI, currently at version 17 and backward compatible from version 15
+- The interface is a standard, backward-compatible C ABI
 - The download includes two built-in sources: Internet Archive and Feeds
 
 ## Why TVOD
