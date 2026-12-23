@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>下载</b></a> ·
-  <a href="https://github.com/CyberTvod/TVOD_Plugins/releases"><b>插件</b></a> ·
   <a href="https://github.com/CyberTvod/TVOD_OpenAPI"><b>开放 API</b></a> ·
   <a href="https://t.me/cybertvod"><b>Telegram 讨论组</b></a>
 </p>
@@ -27,7 +26,6 @@ TVOD 通过来源插件扩展内容来源，每个来源对应 `plugins` 目录�
 
 | 入口 | 内容 |
 |---|---|
-| **[插件下载：TVOD_Plugins](https://github.com/CyberTvod/TVOD_Plugins/releases)** | 来源插件的安装包与功能说明 |
 | **[开放 API：TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI)** | 插件接口定义、开发文档与示例工程 |
 | **[Telegram 讨论组](https://t.me/cybertvod)** | 使用交流与插件开发讨论 |
 
