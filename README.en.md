@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/release-v0.1.1-3F7FF5" alt="Release v0.1.1"></a>
+  <a href="https://github.com/CyberTvod/TVOD/releases"><img src="https://img.shields.io/badge/release-v0.2.0-3F7FF5" alt="Release v0.2.0"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20x64-3F7FF5" alt="Platform: Windows x64">
 </p>
 
@@ -32,16 +32,16 @@ Content sources are added through plugins. Each source is a separate DLL in the 
 | **[Open API: TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI)** | Plugin interface definition, development documentation and sample project |
 | **[Telegram group](https://t.me/cybertvod)** | Usage questions and plugin development |
 
-- Copy the plugin DLL to the `plugins` folder and restart TVOD
-- Plugins can provide link recognition, search, downloads, live streams and on-screen comments (danmaku); the display area, font size and opacity of comments are adjustable during playback
-- The interface is a standard C ABI, currently at version 16 and backward compatible from version 15
+- Install and update plugins under 设置 (Settings) → 更新与插件 (Updates and plugins), then restart TVOD; plugin DLLs can also be copied to the `plugins` folder manually
+- Plugins can provide link recognition, search, category browsing, downloads, live streams, on-screen comments (danmaku) and control bar buttons; the display area, font size and opacity of comments are adjustable during playback
+- The interface is a standard C ABI, currently at version 17 and backward compatible from version 15
 - The download includes two built-in sources: Internet Archive and Feeds
 
 ## Why TVOD
 
 A player should play. TVOD was created to keep that experience simple:
 
-- **It opens as a player.** The main window shows only the picture, with no recommendation feed and no advertising space. Library, search and settings stay out of the way.
+- **It opens as a player.** The main window shows only the picture, with no recommendation feed and no advertising space. Library, Discover and settings stay out of the way.
 - **Torrent streaming should be accessible.** TVOD turns the streaming capability of the public BitTorrent network into something ready to use: paste a link and watch.
 - **Users decide on content and data.** Sources are chosen and added by the user, no account is required, and playback history is stored locally.
 - **It stays light and extensible.** The interface is native code, and new sources are added through plugins, which keeps the main program small.
@@ -67,8 +67,9 @@ A player should play. TVOD was created to keep that experience simple:
 - Episode selection for multi-file torrents; only the selected file is downloaded, and seeking reprioritizes the data needed
 - BitTorrent downloads with resume support, upload limit, cache location and cache size settings
 
-### RSS feeds and search
+### Discover, search and RSS feeds
 
+- The 发现 (Discover) page browses content from each source by category and searches across sources
 - RSS, Atom and Torznab feeds, managed inside the application (up to 64)
 - Torrent, video and audio entries play directly
 - Built-in Internet Archive search with online playback, episode selection and quality switching
@@ -81,6 +82,7 @@ A player should play. TVOD was created to keep that experience simple:
 ### Portable
 
 - Extract and run: no installer and no administrator rights required
+- Check for updates inside the application, for both the main program and plugins
 - Settings, history and the default cache are kept in the program folder
 
 ## Screenshots
@@ -99,7 +101,8 @@ A player should play. TVOD was created to keep that experience simple:
 | Play a magnet link | Copy the link and press `Ctrl+V` |
 | Play a torrent file | Drop the `.torrent` file on the window |
 | Add an RSS feed | 设置 (Settings) → 订阅地址 (Feeds) → 管理 (Manage) |
-| Search | Open 搜索 (Search), select sources and enter a keyword |
+| Search | Open 发现 (Discover) and enter a keyword; select multiple sources under 搜索来源 (Search sources), or leave them unselected to search the source being browsed |
+| Install a plugin | 设置 (Settings) → 更新与插件 (Updates and plugins) → 管理 (Manage), click 安装 (Install), then 重启 (Restart) |
 | Embed in the desktop | Click the button to the left of Minimize in the title bar |
 
 **Keyboard shortcuts**
