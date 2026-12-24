@@ -7,18 +7,20 @@
 <p align="center"><a href="README.md">简体中文</a> · <b>English</b></p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>Download</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>Download for Windows</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD_Update/releases/download/android/TVOD.apk"><b>Download for Android</b></a> ·
   <a href="https://github.com/CyberTvod/TVOD_OpenAPI"><b>Open API</b></a> ·
   <a href="https://t.me/cybertvod"><b>Telegram group</b></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows%20x64-3F7FF5" alt="Platform: Windows x64">
+  <img src="https://img.shields.io/badge/platform-Android-3F7FF5" alt="Platform: Android">
 </p>
 
 ![TVOD borderless video player during playback, with a floating control bar](docs/images/player.png)
 
-TVOD is a **lightweight video player for Windows**, written in C on native Win32 with a fully custom-drawn interface. Playback is powered by [mpv](https://mpv.io/) (libmpv) and BitTorrent by [libtorrent](https://www.libtorrent.org/). It plays local video files, **streams torrents and magnet links while they download**, and includes RSS feeds and Internet Archive search.
+TVOD is a **lightweight video player for Windows**. Playback is powered by [mpv](https://mpv.io/) (libmpv) and BitTorrent by [libtorrent](https://www.libtorrent.org/). It plays local video files, **streams torrents and magnet links while they download**, and includes RSS feeds and Internet Archive search.
 
 ## Plugins and open API
 

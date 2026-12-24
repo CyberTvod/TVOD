@@ -7,18 +7,20 @@
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>下载</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>Windows 版下载</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD_Update/releases/download/android/TVOD.apk"><b>安卓版下载</b></a> ·
   <a href="https://github.com/CyberTvod/TVOD_OpenAPI"><b>开放 API</b></a> ·
   <a href="https://t.me/cybertvod"><b>Telegram 讨论组</b></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-3F7FF5" alt="平台：Windows x64">
+  <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Android-3F7FF5" alt="平台：Android">
 </p>
 
 ![TVOD 无边框播放器的播放界面，底部为悬浮播放控制条](docs/images/player.png)
 
-TVOD 是一款面向 Windows 的**轻量视频播放器**。主程序采用 C 语言与原生 Win32 开发，界面完全自绘，播放内核为 [mpv](https://mpv.io/)（libmpv），BT 引擎为 [libtorrent](https://www.libtorrent.org/)。它既是**本地视频播放器**，也是支持边下边播的**磁力播放器**，并内置 RSS 订阅与 Internet Archive（互联网档案馆）检索。
+TVOD 是一款面向 Windows 的**轻量视频播放器**，播放内核为 [mpv](https://mpv.io/)（libmpv），BT 引擎为 [libtorrent](https://www.libtorrent.org/)。它既是**本地视频播放器**，也是支持边下边播的**磁力播放器**，并内置 RSS 订阅与 Internet Archive（互联网档案馆）检索。
 
 ## 插件与开放 API
 
