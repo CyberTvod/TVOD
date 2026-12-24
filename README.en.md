@@ -31,7 +31,7 @@ Content sources are added through plugins. Each source is a separate DLL in the 
 | **[Open API: TVOD_OpenAPI](https://github.com/CyberTvod/TVOD_OpenAPI)** | Plugin interface definition, development documentation and sample project |
 | **[Telegram group](https://t.me/cybertvod)** | Usage questions and plugin development |
 
-- Install and update plugins under 设置 (Settings) → 更新与插件 (Updates and plugins), then restart TVOD; plugin DLLs can also be copied to the `plugins` folder manually
+- Install and update plugins under 插件 (Plugins) in the title bar, then restart TVOD; plugin DLLs can also be copied to the `plugins` folder manually
 - Plugins can provide link recognition, search, category browsing, downloads, live streams, on-screen comments (danmaku) and control bar buttons; the display area, font size and opacity of comments are adjustable during playback
 - The interface is a standard, backward-compatible C ABI
 - The download includes two built-in sources: Internet Archive and Feeds
@@ -100,8 +100,8 @@ A player should play. TVOD was created to keep that experience simple:
 | Play a magnet link | Copy the link and press `Ctrl+V` |
 | Play a torrent file | Drop the `.torrent` file on the window |
 | Add an RSS feed | 设置 (Settings) → 订阅地址 (Feeds) → 管理 (Manage) |
-| Search | Open 发现 (Discover) and enter a keyword; select multiple sources under 搜索来源 (Search sources), or leave them unselected to search the source being browsed |
-| Install a plugin | 设置 (Settings) → 更新与插件 (Updates and plugins) → 管理 (Manage), click 安装 (Install), then 重启 (Restart) |
+| Search | Enter a keyword on the home page to search the source being browsed; to search several sources at once, click 多源搜索 (Multi-source search) in the title bar |
+| Install a plugin | Click 插件 (Plugins) in the title bar, click 安装 (Install), then 重启 (Restart) |
 | Embed in the desktop | Click the button to the left of Minimize in the title bar |
 
 **Keyboard shortcuts**
