@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>Windows 版下载</b></a> ·
-  <a href="https://github.com/CyberTvod/TVOD_Update/releases/download/android/TVOD.apk"><b>安卓版下载</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD.apk"><b>安卓版下载</b></a> ·
   <a href="https://github.com/CyberTvod/TVOD_OpenAPI"><b>开放 API</b></a> ·
   <a href="https://t.me/cybertvod"><b>Telegram 讨论组</b></a>
 </p>
