@@ -35,17 +35,6 @@ TVOD 是一款**免费、无广告的影视播放器**。按分类浏览电影�
 | **本地视频** | MKV、MP4、AVI、TS、RMVB 等常见格式，支持外挂与内嵌字幕 |
 | **RSS 订阅** | 支持 RSS、Atom 与 Torznab，条目可直接播放 |
 
-## 下载
-
-| 设备 | 文件 | 系统要求 |
-|---|---|---|
-| Windows 电脑 | [最新版本](https://github.com/CyberTvod/TVOD/releases/latest)中的 `win-x64.zip` | Windows 10 / 11 x64，解压即用，无需安装 |
-| Android 手机、平板 | [`TVOD-arm64-v8a.apk`](https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-arm64-v8a.apk) | Android 8.0 或更高版本 |
-| 智能电视、电视盒子（32 位系统） | [`TVOD-TV-armeabi-v7a.apk`](https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-TV-armeabi-v7a.apk) | Android 5.0 或更高版本，支持老电视 |
-| 智能电视、电视盒子（64 位系统） | [`TVOD-TV-arm64-v8a.apk`](https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-TV-arm64-v8a.apk) | Android 8.0 或更高版本 |
-
-不确定电视是 32 位还是 64 位时，请下载 `TVOD-TV-armeabi-v7a.apk`。三个版本都可以在程序内更新。
-
 ## 电视版：IPTV 电视直播与影视
 
 ![TVOD 电视版的 IPTV 频道列表，包含分组、台标、正在播放的节目与节目单](docs/images/tv-live.png)
