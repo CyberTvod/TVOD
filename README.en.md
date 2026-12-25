@@ -35,17 +35,6 @@ TVOD is a **free, ad-free video player**. Browse movies, series, short dramas, a
 | **Local video** | MKV, MP4, AVI, TS, RMVB and other common formats, with external and embedded subtitles |
 | **Feeds** | RSS, Atom and Torznab entries play directly |
 
-## Download
-
-| Device | File | Requirements |
-|---|---|---|
-| Windows PC | `win-x64.zip` in the [latest release](https://github.com/CyberTvod/TVOD/releases/latest) | Windows 10 or 11 x64; portable, no installation |
-| Android phone or tablet | [`TVOD-arm64-v8a.apk`](https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-arm64-v8a.apk) | Android 8.0 or later |
-| Android TV or TV box, 32-bit system | [`TVOD-TV-armeabi-v7a.apk`](https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-TV-armeabi-v7a.apk) | Android 5.0 or later |
-| Android TV or TV box, 64-bit system | [`TVOD-TV-arm64-v8a.apk`](https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-TV-arm64-v8a.apk) | Android 8.0 or later |
-
-If you are not sure which TV file to use, choose `TVOD-TV-armeabi-v7a.apk`. All versions update inside the app.
-
 ## Android TV version: IPTV player and videos
 
 ![TVOD for Android TV: IPTV channel list with groups, logos and program guide](docs/images/tv-live.png)
