@@ -68,7 +68,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 24px}
 <body>
 <header><div class="w">
 <img src="images/icon.png" width="128" height="128" alt=""><b>TVOD 全能播放器</b>
-<nav aria-label="页面导航"><a href="#tv">电视版</a><a href="#phone">手机版</a><a href="#windows">Windows 版</a><a href="#faq">常见问题</a><a href="#download">下载</a><a href="https://github.com/CyberTvod/TVOD">GitHub</a></nav>
+<nav aria-label="页面导航"><a href="#windows">Windows 版</a><a href="#tv">电视版</a><a href="#phone">手机版</a><a href="#faq">常见问题</a><a href="#download">下载</a><a href="https://github.com/CyberTvod/TVOD">GitHub</a></nav>
 </div></header>
 <main>
 <div class="hero w">
@@ -79,7 +79,6 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 24px}
 <a href="https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-arm64-v8a.apk">Android 手机版下载</a>
 <a href="https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-TV-armeabi-v7a.apk">电视版下载</a>
 </div>
-<img class="shot" src="images/home.jpg" width="1600" height="940" alt="TVOD 影视播放器 Windows 版主界面，按分类浏览影片">
 </div>
 
 <section><div class="w">
@@ -95,7 +94,33 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 24px}
 </div>
 </div></section>
 
-<section class="deep" id="tv"><div class="w two">
+<section class="deep" id="windows"><div class="w">
+<div class="two">
+<div>
+<h2>Windows 版：影视、本地视频与磁力播放器</h2>
+<ul>
+<li><b>找片方便</b>启动后按分类浏览，支持单独搜索与多源搜索</li>
+<li><b>剧集页</b>影片横图或海报作为背景，清晰度、选集与剧评在同一页</li>
+<li><b>本地视频</b>将文件拖入窗口即可播放，支持外挂与内嵌字幕</li>
+<li><b>磁力链接与种子</b>按 Ctrl+V 播放已复制的磁力链接，拖动进度后优先获取对应位置的数据</li>
+<li><b>Anime4K 画面增强</b>适合动漫，S、M、L、VL 四档，用于 1080P 以下的视频</li>
+<li><b>解压即用</b>无需安装，在程序内更新，适用于 Windows 10 / 11 x64</li>
+</ul>
+</div>
+<div style="display:grid;gap:20px">
+<img class="shot" src="images/home.jpg" width="1600" height="940" alt="TVOD 影视播放器 Windows 版主界面，按分类浏览影片">
+<img class="shot" loading="lazy" src="images/series.jpg" width="1600" height="900" alt="TVOD 影视播放器 Windows 版的剧集页，影片横图、简介与选集">
+</div>
+</div>
+<dl class="fmt">
+<div><dt>视频</dt><dd>MKV、MP4、AVI、MOV、TS、M2TS、FLV、WebM、WMV、M4V、MPG、MPEG、RMVB、RM、3GP、VOB</dd></div>
+<div><dt>字幕</dt><dd>SRT、ASS、SSA、VTT，以及视频内嵌字幕</dd></div>
+<div><dt>链接</dt><dd>HTTP / HTTPS 媒体地址、磁力链接、.torrent 种子文件</dd></div>
+<div><dt>订阅</dt><dd>RSS、Atom、Torznab</dd></div>
+</dl>
+</div></section>
+
+<section id="tv"><div class="w two">
 <div>
 <h2>电视版：IPTV 电视直播与影视</h2>
 <ul>
@@ -112,7 +137,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 24px}
 </div>
 </div></section>
 
-<section id="phone"><div class="w two phone">
+<section class="deep" id="phone"><div class="w two phone">
 <img class="shot" loading="lazy" src="images/phone.jpg" width="720" height="1280" alt="TVOD Android 手机版的剧集页，竖屏选集播放">
 <div>
 <h2>手机版：Android 影视与短剧播放器</h2>
@@ -124,18 +149,6 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 24px}
 <li><b>继续观看</b>自动记录播放进度，记录仅保存在本机</li>
 </ul>
 </div>
-</div></section>
-
-<section class="deep" id="windows"><div class="w">
-<h2>Windows 版：影视、本地视频与磁力播放器</h2>
-<img class="shot" loading="lazy" src="images/series.jpg" width="1600" height="900" style="margin:20px 0 28px" alt="TVOD 影视播放器 Windows 版的剧集页，影片横图、简介与选集">
-<p class="lead">拖入视频或种子文件即可播放，按 Ctrl+V 播放已复制的磁力链接，拖动进度后优先获取对应位置的数据。适用于 Windows 10 / 11 x64。</p>
-<dl class="fmt">
-<div><dt>视频</dt><dd>MKV、MP4、AVI、MOV、TS、M2TS、FLV、WebM、WMV、M4V、MPG、MPEG、RMVB、RM、3GP、VOB</dd></div>
-<div><dt>字幕</dt><dd>SRT、ASS、SSA、VTT，以及视频内嵌字幕</dd></div>
-<div><dt>链接</dt><dd>HTTP / HTTPS 媒体地址、磁力链接、.torrent 种子文件</dd></div>
-<div><dt>订阅</dt><dd>RSS、Atom、Torznab</dd></div>
-</dl>
 </div></section>
 
 <section id="faq"><div class="w">
