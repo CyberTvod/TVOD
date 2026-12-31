@@ -17,11 +17,13 @@
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Android%20TV-3F7FF5" alt="平台：Android TV">
 </p>
 
-![TVOD 影视播放器主界面：按分类浏览电影、动画与电视剧](docs/images/home.png)
+![TVOD 影视播放器的剧集页：影片横图、简介、清晰度与选集](docs/images/series.jpg)
 
 TVOD 是一款**免费、无广告的影视播放器**。按分类浏览电影、电视剧、短剧、动漫和综艺，也能看电视直播和体育直播，播放本地视频和磁力链接。无需注册账号，电脑、手机、电视三端可用。
 
 ## 能看什么
+
+![TVOD 影视播放器主界面：按分类浏览电影、动漫与电视剧](docs/images/home.jpg)
 
 | 内容 | 说明 |
 |---|---|
@@ -36,7 +38,7 @@ TVOD 是一款**免费、无广告的影视播放器**。按分类浏览电影�
 
 ## 电视版：IPTV 电视直播与影视
 
-![TVOD 电视版的 IPTV 频道列表，包含分组、台标、正在播放的节目与节目单](docs/images/tv-live.png)
+![TVOD 电视版的 IPTV 频道列表，包含分组、台标、正在播放的节目与节目单](docs/images/tv-live.jpg)
 
 - **安装即看**：内置频道列表，自动更新；也支持自定义 M3U、M3U8、TXT 频道列表与 XMLTV（EPG）节目单
 - **自动换线路**：同一频道有多条线路时优先选择清晰、快速的一条，播放中断时自动切换
@@ -45,11 +47,11 @@ TVOD 是一款**免费、无广告的影视播放器**。按分类浏览电影�
 - **手机扫码输入**：搜索内容和频道地址可用手机填写，不必用遥控器逐字输入
 - **支持老电视**：最低 Android 5.0，优先使用电视的硬件解码
 
-![TVOD 电视版的影视页，使用遥控器按分类浏览](docs/images/tv-home.png)
+![TVOD 电视版的剧集页，使用遥控器选集播放](docs/images/tv-series.jpg)
 
 ## 手机版：Android 影视与短剧播放器
 
-<img src="docs/images/phone.png" width="300" align="right" alt="TVOD Android 手机版主页，按分类浏览影视内容">
+<img src="docs/images/phone.jpg" width="300" align="right" alt="TVOD Android 手机版的剧集页，竖屏选集播放">
 
 - **找片方便**：打开即可按分类浏览，支持单独搜索与多源搜索
 - **竖屏看短剧**：上下滑切换分集，直播时上下滑切换直播间
@@ -63,6 +65,12 @@ TVOD 是一款**免费、无广告的影视播放器**。按分类浏览电影�
 <br clear="both">
 
 ## 功能特性
+
+### 闪卡
+
+每台设备一张专属卡片，随累计观看时长变化。Windows 与 Android 手机版可保存图片、分享给好友。
+
+![TVOD 闪卡：每台设备一张，画面与等级各不相同](docs/images/flash.jpg)
 
 ### 弹幕播放器
 
