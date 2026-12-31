@@ -5,7 +5,7 @@
 <p align="center"><b>免费影视播放器与 IPTV 电视直播软件</b><br>电影、电视剧、短剧、番剧、电视直播与体育直播一个软件看完，支持 Windows 电脑、Android 手机、Android TV 智能电视与电视盒子</p>
 
 <p align="center">
-  <a href="https://github.com/CyberTvod/TVOD/releases/latest"><b>Windows 版下载</b></a> ·
+  <a href="https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-win-x64.zip"><b>Windows 版下载</b></a> ·
   <a href="https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-arm64-v8a.apk"><b>Android 手机版下载</b></a> ·
   <a href="https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-TV-armeabi-v7a.apk"><b>电视版下载</b></a> ·
   <a href="https://t.me/cybertvod"><b>Telegram 讨论组</b></a>
