@@ -17,6 +17,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"TVOD 全能播放器","alternateName":"TVOD","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10, Windows 11, Android, Android TV","inLanguage":"zh-CN","url":"https://cybertvod.github.io/TVOD/","downloadUrl":"https://github.com/CyberTvod/TVOD/releases/latest","image":"https://cybertvod.github.io/TVOD/images/icon.png","screenshot":"https://cybertvod.github.io/TVOD/images/series.jpg","sameAs":["https://github.com/CyberTvod/TVOD","https://t.me/cybertvod"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"TVOD 全能播放器功能演示","description":"70 秒了解 TVOD 全能播放器：多源搜索、选集、弹幕、体育直播、IPTV 电视直播，支持 Windows、Android 手机与 Android TV。","thumbnailUrl":"https://cybertvod.github.io/TVOD/images/video.jpg","uploadDate":"2027-01-01T00:00:00+08:00","duration":"PT1M10S","contentUrl":"https://cybertvod.github.io/TVOD/video/tvod.mp4","inLanguage":"zh-CN"}
+</script>
 <style>
 :root{color-scheme:dark;--bg:#121317;--deep:#0b0c0f;--ink:#f3f4f6;--soft:#b3b7c0;--line:#2c2f37;--blue:#2f6fe8;--link:#8db4ff}
 *{box-sizing:border-box;min-width:0}
@@ -41,6 +44,7 @@ p{margin:0 0 16px}
 .get{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 clamp(32px,5vw,56px)}
 .get a{border-radius:99px;padding:11px 26px;text-decoration:none;color:var(--ink);border:1px solid #5a5f6b;font-weight:600}
 .get a:first-child,.get a:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.film{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:12px;border:1px solid var(--line)}
 .shot{border-radius:12px;border:1px solid var(--line)}
 section{padding-block:clamp(48px,7vw,96px)}
 .deep{background:var(--deep)}
@@ -79,6 +83,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 24px}
 <a href="https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-arm64-v8a.apk">Android 手机版下载</a>
 <a href="https://github.com/CyberTvod/TVOD/releases/latest/download/TVOD-TV-armeabi-v7a.apk">电视版下载</a>
 </div>
+<video class="film" controls playsinline preload="none" poster="images/video.jpg" width="1920" height="1080" aria-label="TVOD 全能播放器功能演示视频"><source src="video/tvod.mp4" type="video/mp4"></video>
 </div>
 
 <section><div class="w">
