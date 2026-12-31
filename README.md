@@ -11,6 +11,8 @@
   <a href="https://t.me/cybertvod"><b>Telegram 讨论组</b></a>
 </p>
 
+https://github.com/user-attachments/assets/79899346-9697-45bb-a423-118ca6f40511
+
 <p align="center">
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-3F7FF5" alt="平台：Windows x64">
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Android-3F7FF5" alt="平台：Android">
