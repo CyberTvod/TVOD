@@ -17,13 +17,13 @@
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Android%20TV-3F7FF5" alt="平台：Android TV">
 </p>
 
-![TVOD 影视播放器的剧集页：影片横图、简介、清晰度与选集](docs/images/series.jpg)
+![TVOD 影视播放器主界面：按分类浏览电影、动漫与电视剧](docs/images/home.jpg)
 
 TVOD 是一款**免费、无广告的影视播放器**。按分类浏览电影、电视剧、短剧、动漫和综艺，也能看电视直播和体育直播，播放本地视频和磁力链接。无需注册账号，电脑、手机、电视三端可用。
 
 ## 能看什么
 
-![TVOD 影视播放器主界面：按分类浏览电影、动漫与电视剧](docs/images/home.jpg)
+![TVOD 影视播放器的剧集页：影片横图、简介、清晰度与选集](docs/images/series.jpg)
 
 | 内容 | 说明 |
 |---|---|
