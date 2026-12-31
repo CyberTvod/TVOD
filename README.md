@@ -156,6 +156,8 @@ TVOD 是一款**免费、无广告的影视播放器**。按分类浏览电影�
 | [libtorrent](https://github.com/arvidn/libtorrent) | 2.0.16（含两处针对边下边播的修改） | BT 引擎 | [BSD-3-Clause](licenses/libtorrent-LICENSE.txt) |
 | [OpenSSL](https://github.com/openssl/openssl) | 3.5.10 | BT 的 HTTPS 连接 | [Apache-2.0](licenses/OpenSSL-Apache-2.0.txt) |
 | [Boost](https://github.com/boostorg/boost) | 1.93.0 | libtorrent 依赖 | [BSL-1.0](licenses/Boost-BSL-1.0.txt) |
+| [Anime4K](https://github.com/bloc97/Anime4K) | v4 | 动漫画面增强 | [MIT，部分文件为公共领域](licenses/Anime4K-LICENSE.txt) |
+| [WebView2 加载库](https://www.nuget.org/packages/Microsoft.Web.WebView2) | 1.0.2903.40 | 网页播放与人机验证 | [BSD-3-Clause](licenses/WebView2-LICENSE.txt) |
 
 `libmpv-2.dll` 采用 [mpv-winbuild](https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-12-21-af4a2cd749) 提供的 LGPL 构建，未作修改，以动态链接方式加载，可替换为接口兼容的其他版本。该文件还静态链接了其他第三方库，其清单与构建脚本见 [mpv-winbuild-cmake](https://github.com/zhongfly/mpv-winbuild-cmake)。
 
